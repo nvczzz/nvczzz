@@ -1,9 +1,7 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" alt="Nguyen Van Chung — software development and cybersecurity learner" width="100%">
-  </picture>
+<p align="center">
+  <img src="./banner.svg" width="100%" alt="NVC Profile Banner"/>
+</p>
 </div><h2 align="center">Hi, I'm Nguyen Van Chung 👋</h2><p align="center">
   I’m learning to build practical software and understand how systems work.
   I’m especially interested in Python, web development, and cybersecurity.
