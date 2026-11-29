@@ -1,11 +1,18 @@
-<div align="center">
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="NVC Profile Banner"/>
+  <img
+    src="./banner.svg"
+    width="100%"
+    alt="NVC - GitHub Profile Banner"
+  >
 </p>
-</div><h2 align="center">Hi, I'm Nguyen Van Chung 👋</h2><p align="center">
-  I’m learning to build practical software and understand how systems work.
-  I’m especially interested in Python, web development, and cybersecurity.
-</p>About
+
+<h2 align="center">Hi, I'm Nguyen Van Chung 👋</h2>
+
+<p align="center">
+  I'm learning to build practical software and understand how systems work.
+  I'm especially interested in Python, web development, and cybersecurity.
+</p>
+About
 - 🌱 Currently strengthening my foundations in Python and software development.
 - 🧩 Interested in backend development, system fundamentals, and cybersecurity.
 - 🛠️ Prefer learning by building and improving practical projects.
